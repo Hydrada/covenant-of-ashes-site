@@ -53,13 +53,16 @@ html {
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
   margin: 0;
   background-color: var(--bg-void);
   color: var(--text-primary);
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 img {
@@ -143,7 +146,7 @@ button {
 
 .brand-name {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: clamp(1rem, 3.8vw, 1.2rem);
   font-weight: 700;
   letter-spacing: 0.02em;
   color: var(--text-primary);
@@ -218,7 +221,8 @@ button {
 /* Hero — Full-bleed viewport bleeding to y = 0 */
 .hero {
   position: relative;
-  min-height: 100svh;
+  min-height: clamp(620px, 100svh, 960px);
+  max-height: 980px;
   display: flex;
   align-items: flex-end;
   padding-top: 6rem;
@@ -250,18 +254,21 @@ button {
 .hero-content {
   position: relative;
   z-index: 1;
+  width: 100%;
+  min-width: 0;
   max-width: 780px;
 }
 
 .hero h1 {
   margin: 0 0 1.25rem;
   font-family: var(--font-display);
-  font-size: clamp(3rem, 7vw, 5.75rem);
+  font-size: clamp(2.15rem, 6.5vw, 5.75rem);
   font-weight: 700;
-  line-height: 0.98;
+  line-height: 1.02;
   letter-spacing: -0.02em;
   color: #f4eee2;
   text-shadow: 0 12px 36px rgba(5, 8, 14, 0.72);
+  overflow-wrap: break-word;
 }
 
 .hero-subtitle {
@@ -803,13 +810,13 @@ figcaption {
   .ashford-split,
   .necro-showcase,
   .feature-band {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .factions-grid,
   .class-facts,
   .systems-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.75rem;
   }
 
@@ -844,7 +851,7 @@ figcaption {
   }
 
   .gallery-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .gallery-item-wide {
@@ -852,7 +859,7 @@ figcaption {
   }
 
   .update-item {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.65rem;
   }
 }
