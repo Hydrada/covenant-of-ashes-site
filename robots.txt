@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hydrada.github.io/covenant-of-ashes-site/sitemap.xml
