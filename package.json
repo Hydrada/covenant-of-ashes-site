@@ -1,0 +1,19 @@
+{
+  "name": "covenant-of-ashes-site",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.2.5",
+    "@fontsource/cinzel-decorative": "^5.2.5",
+    "@fontsource/plus-jakarta-sans": "^5.2.5"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

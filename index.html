@@ -3,35 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Covenant of Ashes | Stylized Dark-Fantasy MMO</title>
-  <meta name="description" content="Covenant of Ashes is a stylized dark-fantasy, World of Warcraft-style MMO in development on Unreal Engine 5.8. Explore Vaelor, master seven classes, and confront the Umbral Blight.">
-  <meta name="theme-color" content="#0D1119">
-  <link rel="canonical" href="https://hydrada.github.io/covenant-of-ashes-site/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Covenant of Ashes | Stylized Dark-Fantasy MMORPG</title>
+  <meta
+    name="description"
+    content="Covenant of Ashes is a stylized dark-fantasy, WoW-style MMORPG in development on Unreal Engine 5.8. Explore seven zones from Ashford Vale to the Pale Citadel, play Human or Elf, and command the Necromancer's undead Ash-Fiend."
+  >
+  <meta name="theme-color" content="#060508">
+  <link rel="canonical" href="https://covenant-of-ashes.pages.dev/">
+
+  <!-- Favicons derived from the Covenant of Ashes Crown Sigil -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
   <!-- OpenGraph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Covenant of Ashes">
-  <meta property="og:title" content="Covenant of Ashes | Stylized Dark-Fantasy MMO">
-  <meta property="og:description" content="A stylized dark-fantasy MMO in development on Unreal Engine 5.8. Explore Ashford Vale, command the Necromancer and Ash-Fiend, and delve into Vaelor's dungeons.">
-  <meta property="og:url" content="https://hydrada.github.io/covenant-of-ashes-site/">
-  <meta property="og:image" content="https://hydrada.github.io/covenant-of-ashes-site/assets/images/og-cover.jpg">
+  <meta property="og:title" content="Covenant of Ashes | Stylized Dark-Fantasy MMORPG">
+  <meta
+    property="og:description"
+    content="A WoW-style stylized dark-fantasy MMORPG in development on Unreal Engine 5.8. Journey from Ashford Vale to the Pale Citadel across seven zones, levels 1–40."
+  >
+  <meta property="og:url" content="https://covenant-of-ashes.pages.dev/">
+  <meta property="og:image" content="https://covenant-of-ashes.pages.dev/og-cover.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="An armored warrior standing on the stone parapet of a dark-fantasy citadel overlooking the coast and town below in Covenant of Ashes.">
+  <meta
+    property="og:image:alt"
+    content="Covenant of Ashes key art showing the gold title banner and a hooded necromancer overlooking a dark citadel under a purple storm."
+  >
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Covenant of Ashes | Stylized Dark-Fantasy MMO">
-  <meta name="twitter:description" content="A stylized dark-fantasy MMO in development on Unreal Engine 5.8. Explore Vaelor, master seven classes, and survive the Umbral Blight.">
-  <meta name="twitter:image" content="https://hydrada.github.io/covenant-of-ashes-site/assets/images/og-cover.jpg">
-
-  <!-- Fonts: Cinzel (display) + Plus Jakarta Sans (body) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css">
+  <meta name="twitter:title" content="Covenant of Ashes | Stylized Dark-Fantasy MMORPG">
+  <meta
+    name="twitter:description"
+    content="A WoW-style stylized dark-fantasy MMORPG in development on Unreal Engine 5.8. Join the Discord to follow progress and upcoming playtests."
+  >
+  <meta name="twitter:image" content="https://covenant-of-ashes.pages.dev/og-cover.jpg">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -39,11 +49,13 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Covenant of Ashes home">
-        <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <path d="M16 3L25 14.5L16 29L7 14.5L16 3Z" stroke="#C39453" stroke-width="1.75"/>
-          <path d="M16 9L20.5 15.5L16 23L11.5 15.5L16 9Z" fill="#46FFD0" fill-opacity="0.85"/>
-          <circle cx="16" cy="15.5" r="2" fill="#0D1119"/>
-        </svg>
+        <img
+          class="brand-sigil"
+          src="/src/assets/images/crown-sigil-256.webp"
+          alt=""
+          width="36"
+          height="36"
+        >
         <span class="brand-name">Covenant of Ashes</span>
       </a>
 
@@ -51,11 +63,20 @@
         <a href="#world">World</a>
         <a href="#necromancer">Necromancer</a>
         <a href="#classes">Classes</a>
-        <a href="#features">Features</a>
+        <a href="#features">Systems</a>
+        <a href="#roadmap">Roadmap</a>
         <a href="#media">Media</a>
-        <a href="#updates">Dev Updates</a>
-        <a href="#community">Community</a>
-        <a href="https://discord.gg/kRW4ZWgRWd" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a
+          class="nav-discord"
+          href="https://discord.gg/kRW4ZWgRWd"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/>
+          </svg>
+          Discord
+        </a>
       </nav>
 
       <button
@@ -76,11 +97,18 @@
         <a href="#world">World</a>
         <a href="#necromancer">Necromancer</a>
         <a href="#classes">Classes</a>
-        <a href="#features">Features</a>
+        <a href="#features">Systems</a>
+        <a href="#roadmap">Roadmap</a>
         <a href="#media">Media</a>
-        <a href="#updates">Dev Updates</a>
-        <a href="#community">Community</a>
-        <a href="https://discord.gg/kRW4ZWgRWd" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="#updates">Dev Log</a>
+        <a
+          class="cta-primary"
+          href="https://discord.gg/kRW4ZWgRWd"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Join the Discord
+        </a>
       </nav>
     </div>
   </header>
@@ -88,199 +116,211 @@
   <main id="main-content">
     <!-- Hero -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-media" aria-hidden="true">
-        <img
-          src="assets/images/hero-bastion-parapet.webp"
-          alt=""
-          width="1014"
-          height="550"
-          fetchpriority="high"
-        >
-        <div class="hero-scrim"></div>
+      <div class="hero-art-wrap">
+        <picture>
+          <source
+            media="(max-width: 767px)"
+            srcset="/src/assets/images/hero-title-banner-800.webp"
+          >
+          <img
+            class="hero-art"
+            src="/src/assets/images/hero-title-banner.webp"
+            alt="Covenant of Ashes title art with a hooded necromancer gazing toward a towering citadel under a purple Hollow Veil storm."
+            width="1280"
+            height="720"
+            fetchpriority="high"
+          >
+        </picture>
+        <div class="hero-scrim" aria-hidden="true"></div>
       </div>
 
+      <canvas class="hero-embers" id="hero-embers" aria-hidden="true"></canvas>
+
       <div class="container hero-content">
-        <h1 id="hero-title">Covenant of Ashes</h1>
-        <p class="hero-subtitle">
-          A stylized dark-fantasy MMO in development on Unreal Engine 5.8. Walk the fractured continent of Vaelor, master seven classes, and stand against the Umbral Blight.
+        <h1 class="sr-only" id="hero-title">Covenant of Ashes</h1>
+        <p class="hero-tagline">
+          A stylized dark-fantasy, WoW-style MMORPG in development on Unreal Engine 5.8. Seven zones, <span style="white-space:nowrap">levels 1&#8211;40</span>, from Ashford Vale to the Pale Citadel.
         </p>
-        <a class="cta-primary" href="#necromancer">Explore the classes</a>
+        <div class="hero-actions">
+          <a
+            class="cta-primary"
+            href="https://discord.gg/kRW4ZWgRWd"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/>
+            </svg>
+            Join the Discord
+          </a>
+          <a class="hero-secondary-link" href="#roadmap">See the development roadmap</a>
+        </div>
       </div>
     </section>
 
-    <!-- World & Lore -->
-    <section class="section section-world" id="world" aria-labelledby="world-title">
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider-gem"></span>
+    </div>
+
+    <!-- World & Seven Zones -->
+    <section class="section" id="world" aria-labelledby="world-title">
       <div class="container">
-        <div class="section-intro">
-          <h2 id="world-title">The Shattered Reach of Vaelor</h2>
+        <div class="section-intro" data-reveal>
+          <h2 class="gold-heading" id="world-title">The Shattered Reach of Vaelor</h2>
           <p>
-            Vaelor is a morally gray dark-fantasy continent torn by a three-way civil war while an extradimensional breach, the Hollow Veil, bleeds an entropic corruption known as the Umbral Blight across the borderlands.
+            Vaelor is a 4 km open world torn by a three-way civil war while an extradimensional breach, the Hollow Veil, bleeds the Umbral Blight across the borderlands. Begin in the twilight starter valley of Ashford Vale and journey across seven handcrafted zones for levels 1–40, culminating at the Pale Citadel.
           </p>
         </div>
 
-        <div class="world-stage">
-          <figure class="world-lead-figure">
+        <div class="world-triptych" data-reveal>
+          <figure class="media-frame">
             <img
-              src="assets/images/world-highhold-aerial.webp"
-              alt="Aerial view of Highhold harbor, sea-gate towers, and a lantern-lit cobblestone road climbing through town toward the hillside citadel."
-              width="1014"
-              height="550"
+              src="/src/assets/images/ashford-gate.webp"
+              srcset="/src/assets/images/ashford-gate-720.webp 720w, /src/assets/images/ashford-gate.webp 1440w"
+              sizes="(max-width: 819px) 100vw, 56vw"
+              alt="Low-angle twilight view of the fortified Ashford gatehouse with vertical glowing amber window slits."
               loading="lazy"
               decoding="async"
             >
-            <figcaption>Highhold harbor and hillside citadel along the western coast of Vaelor.</figcaption>
+            <figcaption>Ashford Gatehouse rising over the twilight starter road into Ashford Vale.</figcaption>
           </figure>
 
-          <figure class="world-secondary-figure">
+          <figure class="media-frame">
             <img
-              src="assets/images/world-bastion-pyres.webp"
-              alt="Multi-tiered stone citadel with flaming rooftop pyres, glowing slit windows, and a lit stone gatehouse bridge at dusk."
-              width="1014"
-              height="550"
+              src="/src/assets/images/world-ashford-streetlamps.webp"
+              alt="Lantern-lit cobblestone street climbing between timber-framed houses with warm amber arched windows."
               loading="lazy"
               decoding="async"
             >
-            <figcaption>Fortified stone bastions keep watch over the borderlands with rooftop signal pyres.</figcaption>
+            <figcaption>Warm amber lanterns and slate walls keep watch inside the 90-meter village sanctuary.</figcaption>
           </figure>
         </div>
 
-        <div class="factions-grid" aria-label="The three factions of Vaelor">
-          <article class="faction-column">
+        <div class="factions-row" data-reveal aria-label="The three factions of Vaelor">
+          <article class="faction-item">
             <h3>The Iron Synod</h3>
-            <p class="meta-line">Eastern cathedral-states</p>
+            <p class="meta-subtitle">Eastern cathedral-states</p>
             <p>
               Zealous inquisitors who burn infected villages to contain the Umbral Blight and hoard pre-collapse relics behind fortress walls.
             </p>
           </article>
 
-          <article class="faction-column">
+          <article class="faction-item">
             <h3>The Ashen Pact</h3>
-            <p class="meta-line">Northern highland warbands and exiled mages</p>
+            <p class="meta-subtitle">Northern highland warbands</p>
             <p>
-              Hardened mercenaries who weaponize Blight-forged steel and blood alchemy to endure where older orders faltered.
+              Hardened mercenaries and exiled mages who weaponize Blight-forged steel and blood alchemy to endure where older orders faltered.
             </p>
           </article>
 
-          <article class="faction-column">
+          <article class="faction-item">
             <h3>The Thornbound Freeholds</h3>
-            <p class="meta-line">Western coastal guilds and ranger enclaves</p>
+            <p class="meta-subtitle">Western coastal guilds</p>
             <p>
-              Independent city-states funding relic-hunters and scouts to keep vital trade lanes open along the coast.
+              Independent city-states and ranger enclaves funding relic-hunters and scouts to hold the vital trade lanes along the coast.
             </p>
           </article>
         </div>
 
-        <div class="ashford-split">
-          <div class="ashford-copy">
-            <h3>Ashford Vale</h3>
-            <p>
-              Every journey begins in Ashford Vale, built on classic hub-and-spoke town design under a cool twilight sky. A 90-meter peaceful town sanctuary surrounds the plaza, keeping hostile camps outside the stone walls while winding cobblestone roads lead west toward the Undercrypt and out across seven playable regions.
-            </p>
-            <p>
-              Warm amber street lanterns and glowing tavern windows anchor the town against cool moonlit slate, with dedicated trainers, vendors, and a baked bird's-eye world map guiding quest progression from Level 1 to Level 40.
-            </p>
-          </div>
-          <figure class="ashford-figure">
+        <div class="atlas-grid" data-reveal>
+          <div class="atlas-map-wrap" id="atlas-map-wrap">
             <img
-              src="assets/images/world-ashford-streetlamps.webp"
-              alt="Low-angle view of a cobblestone street ascending past a wrought-iron street lantern and timber-framed houses with warm amber arched windows."
-              width="1014"
-              height="550"
+              class="atlas-map-img"
+              src="/src/assets/images/vaelor-world-map.webp"
+              srcset="/src/assets/images/vaelor-world-map-640.webp 640w, /src/assets/images/vaelor-world-map.webp 1164w"
+              sizes="(max-width: 959px) 100vw, 52vw"
+              alt="Baked top-down terrain map of the 4 km open world of Vaelor displaying all seven zones surrounding the Pale Citadel."
               loading="lazy"
               decoding="async"
             >
-            <figcaption>Warm amber practical lanterns and slate walls along the roads of Ashford Vale.</figcaption>
-          </figure>
+          </div>
+
+          <div class="atlas-panel">
+            <div class="atlas-panel-head">
+              <h3>Seven Zones · Levels 1–40</h3>
+              <p>Select a pin on the map or choose a region below to explore Vaelor from Ashford Vale to the Pale Citadel.</p>
+            </div>
+
+            <div class="zone-list" id="zone-list" role="group" aria-label="Zones of Vaelor"></div>
+
+            <div class="zone-detail" aria-live="polite">
+              <p class="zone-detail-meta" id="zone-detail-meta">Levels 1–10 · Starter Zone</p>
+              <h4 id="zone-detail-title">Ashford Vale</h4>
+              <p id="zone-detail-summary"></p>
+              <p class="zone-detail-landmarks" id="zone-detail-landmarks"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="races-band" data-reveal>
+          <h3>Playable Races: Human &amp; Elf</h3>
+          <p>
+            Begin your story as a <strong>Human</strong> or <strong>Elf</strong>, male or female, built on unified base bodies with hair, face, and skin customization. Modular stylized armor and jewelry equip directly onto your hero as you level across Vaelor.
+          </p>
         </div>
       </div>
     </section>
 
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider-gem"></span>
+    </div>
+
     <!-- Flagship Class: Necromancer -->
-    <section class="section section-necromancer" id="necromancer" aria-labelledby="necro-title">
+    <section class="section section-veil" id="necromancer" aria-labelledby="necro-title">
       <div class="container">
-        <div class="necro-header">
-          <h2 id="necro-title">Flagship class: The Necromancer</h2>
+        <div class="section-intro" data-reveal>
+          <h2 class="gold-heading" id="necro-title">The Necromancer</h2>
           <p>
-            Cloaked in weathered cloth and bone fetishes, the Necromancer commands bound souls with a forked bone staff and fights beside a permanent demonic companion, the Ash-Fiend.
+            Flagship class and vertical-slice benchmark for Covenant of Ashes. Necromancers are <strong>spellcrafters of the dead, not demons</strong> — weaving grave ash, bound souls, and teal soulfire alongside the undead Ash-Fiend and Boneguard.
           </p>
         </div>
 
-        <div class="necro-showcase">
-          <div class="necro-stage">
-            <figure class="necro-main-frame">
-              <img
-                id="necro-stage-img"
-                src="assets/images/necro-dusk-spell-bloom.webp"
-                alt="Hooded Necromancer casting a glowing ground spell ring in Ashford Dusk beside the towering magma-veined Ash-Fiend companion."
-                width="1280"
-                height="720"
-                loading="lazy"
-                decoding="async"
-              >
+        <div class="necro-grid" data-reveal>
+          <div>
+            <figure class="necro-frame">
+              <div class="necro-img-box" id="necro-img-box">
+                <img
+                  id="necro-stage-img"
+                  src="/src/assets/images/ash-fiend-undead.webp"
+                  alt="Front and rear studio view of the undead Ash-Fiend construct: weathered bone, sinew, and grave ash glowing with teal soulfire inside its ribcage."
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
               <figcaption id="necro-stage-caption">
-                Ashford Dusk in-engine capture: Necromancer casting alongside the Ash-Fiend with the dedicated Pet Unit Frame and 7-button Pet Bar.
+                The undead Ash-Fiend — a risen construct of bone, sinew, and grave ash bound by teal soulfire. Not a demon.
               </figcaption>
             </figure>
 
-            <div class="necro-switcher" role="tablist" aria-label="Necromancer showcase views">
-              <button
-                class="necro-tab is-active"
-                type="button"
-                role="tab"
-                aria-selected="true"
-                data-src="assets/images/necro-dusk-spell-bloom.webp"
-                data-alt="Hooded Necromancer casting a glowing ground spell ring in Ashford Dusk beside the towering magma-veined Ash-Fiend companion."
-                data-caption="Ashford Dusk in-engine capture: Necromancer casting alongside the Ash-Fiend with the dedicated Pet Unit Frame and 7-button Pet Bar."
-              >
-                Spell bloom in Ashford Dusk
-              </button>
-              <button
-                class="necro-tab"
-                type="button"
-                role="tab"
-                aria-selected="false"
-                data-src="assets/images/necro-dusk-hero-pet.webp"
-                data-alt="Close-up of the hooded Necromancer and towering Ash-Fiend demon pet standing in Ashford Plaza under twilight lighting."
-                data-caption="Bespoke 2K PBR Necromancer (178 cm) and towering Ash-Fiend companion with glowing ember fissures."
-              >
-                Hero and Ash-Fiend silhouette
-              </button>
-              <button
-                class="necro-tab"
-                type="button"
-                role="tab"
-                aria-selected="false"
-                data-src="assets/images/necro-char-select.webp"
-                data-alt="Character creation screen showing the hooded Necromancer model, seven-class roster, starter spell icons, and appearance controls."
-                data-caption="Live character creation studio preview featuring the Necromancer across the seven-class roster."
-              >
-                Character creation preview
-              </button>
-            </div>
+            <div class="necro-tabs" id="necro-tabs" role="tablist" aria-label="Necromancer showcase views"></div>
           </div>
 
-          <div class="necro-details">
+          <div class="necro-copy">
             <h3>Command the Ash-Fiend and Boneguard</h3>
             <p>
-              Built as the vertical-slice benchmark for Covenant of Ashes, the Necromancer pairs a permanent demonic companion controlled via the 7-button Pet Action Bar with a timed cooldown burst summon, Summon Boneguard.
+              Pair permanent pet mastery with timed burst summoning. Your undead Ash-Fiend answers every stance on the dedicated 7-button Pet Action Bar, while Summon Boneguard raises a hooded sentinel armed with a curved sickle to break elite targets.
             </p>
 
-            <dl class="spec-list">
+            <dl class="spec-ledger">
               <div class="spec-row">
-                <dt>Armor and weapon</dt>
-                <dd>Cloth robes and vestments, Necromancer bone staff</dd>
+                <dt>Philosophy</dt>
+                <dd>Spellcrafters of the dead, not demons — bone, grave ash, and soulfire.</dd>
               </div>
               <div class="spec-row">
-                <dt>Primary resource</dt>
-                <dd>Will and Soul Shards</dd>
+                <dt>Armor &amp; Weapon</dt>
+                <dd>Cloth robes and vestments, forked bone staff.</dd>
               </div>
               <div class="spec-row">
-                <dt>Permanent companion</dt>
-                <dd>Ash-Fiend demon pet with Attack, Follow, Stay, Assist, Defensive, Passive, and Dismiss stances</dd>
+                <dt>Primary Resource</dt>
+                <dd>Will and Soul Shards.</dd>
               </div>
               <div class="spec-row">
-                <dt>Signature spells</dt>
-                <dd>Blight (Lv 22), Soul Siphon (Lv 26), Grim Harvest (Lv 30), Crimson Cataclysm (Lv 35), Abyssal Reckoning (Lv 40 capstone)</dd>
+                <dt>Permanent Companion</dt>
+                <dd>Undead Ash-Fiend pet with Attack, Follow, Stay, Assist, Defensive, Passive, and Dismiss stances.</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Timed Summon &amp; Capstone</dt>
+                <dd>Summon Boneguard, Blight, Soul Siphon, Grim Harvest, Crimson Cataclysm, and Abyssal Reckoning (Lv 40).</dd>
               </div>
             </dl>
           </div>
@@ -288,46 +328,43 @@
       </div>
     </section>
 
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider-gem"></span>
+    </div>
+
     <!-- Seven Classes -->
-    <section class="section section-classes" id="classes" aria-labelledby="classes-title">
+    <section class="section" id="classes" aria-labelledby="classes-title">
       <div class="container">
-        <div class="section-intro">
-          <h2 id="classes-title">Seven Playable Classes</h2>
+        <div class="section-intro" data-reveal>
+          <h2 class="gold-heading" id="classes-title">Seven Classes of Vaelor</h2>
           <p>
-            Each class follows strict armor and weapon proficiency, learns spells automatically as you level from 1 to 40, and culminates in a bespoke Level 40 capstone spell.
+            The Necromancer leads our first playable class slice, with six additional archetypes designed around classic MMORPG roles, strict armor proficiencies, and Level 40 capstones shaped alongside playtester feedback.
           </p>
         </div>
 
-        <div class="class-browser">
-          <div class="class-tabs" role="tablist" aria-label="Playable classes">
-            <button class="class-tab is-active" type="button" role="tab" id="tab-necromancer" aria-selected="true" aria-controls="class-panel" data-class="necromancer">Necromancer</button>
-            <button class="class-tab" type="button" role="tab" id="tab-warrior" aria-selected="false" aria-controls="class-panel" data-class="warrior">Warrior</button>
-            <button class="class-tab" type="button" role="tab" id="tab-rogue" aria-selected="false" aria-controls="class-panel" data-class="rogue">Rogue</button>
-            <button class="class-tab" type="button" role="tab" id="tab-ranger" aria-selected="false" aria-controls="class-panel" data-class="ranger">Ranger</button>
-            <button class="class-tab" type="button" role="tab" id="tab-mage" aria-selected="false" aria-controls="class-panel" data-class="mage">Mage</button>
-            <button class="class-tab" type="button" role="tab" id="tab-cleric" aria-selected="false" aria-controls="class-panel" data-class="cleric">Cleric</button>
-            <button class="class-tab" type="button" role="tab" id="tab-paladin" aria-selected="false" aria-controls="class-panel" data-class="paladin">Paladin</button>
-          </div>
+        <div data-reveal>
+          <div class="class-tabs" id="class-tabs" role="tablist" aria-label="Playable classes"></div>
 
           <div class="class-panel" id="class-panel" role="tabpanel" aria-labelledby="tab-necromancer">
-            <div class="class-panel-head">
+            <div class="class-panel-top">
               <h3 id="class-name">Necromancer</h3>
-              <p class="meta-line" id="class-meta">Cloth armor · Will and Shards · Demonic pet summoner</p>
+              <span class="class-status" id="class-status">First Class · Vertical Slice</span>
             </div>
+            <p class="class-meta" id="class-meta">Cloth armor · Will &amp; Soul Shards · Spellcrafter of the dead</p>
             <p class="class-summary" id="class-summary">
-              Commands the permanent Ash-Fiend demon pet alongside timed Boneguard burst summons, draining life and unleashing ash and crimson devastation across the battlefield.
+              A spellcrafter of the dead, not demons. Fights beside a permanent undead Ash-Fiend companion controlled via the 7-button Pet Bar and calls forth the Boneguard summon for decisive bursts.
             </p>
             <dl class="class-facts">
               <div class="class-fact">
-                <dt>Combat identity</dt>
-                <dd id="class-identity">Cloth caster with bone staff, zero shields or swords, backed by permanent pet control.</dd>
+                <dt>Combat Identity</dt>
+                <dd id="class-identity">Cloth robes and bone staff with necrotic soulfire casting, curses, and disciplined undead pet control.</dd>
               </div>
               <div class="class-fact">
-                <dt>Companion</dt>
-                <dd id="class-companion">Permanent Ash-Fiend demon pet plus timed Summon Boneguard guardian.</dd>
+                <dt>Companion / Role</dt>
+                <dd id="class-companion">Permanent undead Ash-Fiend construct plus timed Summon Boneguard sentinel.</dd>
               </div>
               <div class="class-fact">
-                <dt>Level 22 to 40 milestones</dt>
+                <dt>Level 22–40 Milestones</dt>
                 <dd id="class-spells">Blight (Lv 22), Soul Siphon (Lv 26), Grim Harvest (Lv 30), Crimson Cataclysm (Lv 35), Abyssal Reckoning (Lv 40 capstone).</dd>
               </div>
             </dl>
@@ -336,221 +373,174 @@
       </div>
     </section>
 
-    <!-- Core Features -->
-    <section class="section section-features" id="features" aria-labelledby="features-title">
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider-gem"></span>
+    </div>
+
+    <!-- Core MMORPG Systems -->
+    <section class="section section-alt" id="features" aria-labelledby="features-title">
       <div class="container">
-        <div class="section-intro">
-          <h2 id="features-title">Built for Classic MMO Feel</h2>
+        <div class="section-intro" data-reveal>
+          <h2 class="gold-heading" id="features-title">Classic MMORPG Feel, Modern Craft</h2>
           <p>
-            Modern Unreal Engine 5.8 Lumen lighting paired with responsive third-person controls, meaningful world danger, and full dungeon, pet, and crafting loops.
+            Built in Unreal Engine 5.8 around responsive tab-target combat, A/D lateral strafing, line-of-sight blocking, a 1.5-second global cooldown with spell queueing, and meaningful open-world progression.
           </p>
         </div>
 
-        <div class="feature-band">
-          <div class="feature-copy">
-            <h3>Walkable Dungeons and Reliquaries</h3>
+        <div class="feature-split" data-reveal>
+          <div class="feature-text">
+            <h3>Walkable Dungeons and the Pale Citadel Raid</h3>
             <p>
-              Step directly through world doors into finished dungeon halls including The Undercrypt Vigil, Countervault, Lost Shift, and Sunken Crypt. Open stone doors, pull levers, search reliquaries, clear 11 guards, defeat the dungeon boss, claim the chest, and exit back to the same doorway.
+              Enter directly through world doors into torchlit crypts, vaults, and sunken halls. Fight through trash packs, pull levers, defeat dungeon bosses, and step back out the doorway you entered.
             </p>
             <p>
-              Combat enforces real line-of-sight blocking, a 1.5-second global cooldown with spell queueing, snappy A/D lateral strafing, and zero passive in-combat health regeneration. Falling in battle releases you as an Ashen Wraith to reclaim your body or accept resurrection at a wayshrine.
+              The roadmap scales up to five repeatable 5-player dungeons across Normal, Heroic, and Mythic difficulties with daily lockouts and a reset-dungeons option, culminating in a 10-player raid beneath the Pale Citadel.
             </p>
           </div>
-          <figure class="feature-figure">
+          <figure class="media-frame">
             <img
-              src="assets/images/dungeon-drowned-marches.webp"
-              alt="Armored warrior standing inside a narrow stone dungeon corridor illuminated by warm wall torches."
-              width="1014"
-              height="550"
+              src="/src/assets/images/undercrypt-boss.webp"
+              srcset="/src/assets/images/undercrypt-boss-640.webp 640w, /src/assets/images/undercrypt-boss.webp 1280w"
+              sizes="(max-width: 879px) 100vw, 52vw"
+              alt="Inside the brazier-lit Chapel Undercrypt boss chamber as a player confronts the Vigil Ossuary Knight."
               loading="lazy"
               decoding="async"
             >
-            <figcaption>Torchlit stone corridors leading into Vaelor's underground crypts and vaults.</figcaption>
+            <figcaption>Chapel Undercrypt beneath Ashford Vale, illuminated by warm ritual braziers.</figcaption>
           </figure>
         </div>
 
-        <div class="systems-grid">
-          <article class="system-block">
-            <h3>Dedicated Pet Control</h3>
+        <div class="feature-split is-reversed" data-reveal>
+          <div class="feature-text">
+            <h3>Modular Gear on a Classic Character Panel</h3>
             <p>
-              Both the Necromancer's permanent Ash-Fiend and the Ranger's permanent Ash-Hound feature a dedicated Pet Unit Frame beneath the player frame and a 7-button Pet Action Bar covering Attack, Follow, Stay, Assist, Defensive, Passive, and Dismiss.
+              Equip stylized armor, cloaks, weapons, and jewelry directly onto your Human or Elf hero with live slot swapping and strict class armor proficiency across cloth, leather, and plate.
             </p>
-          </article>
+            <p>
+              Manage your 16-slot backpack and four equippable bag slots, track objectives on the baked minimap, inspect stats at a glance, and rebind every key in the options menu.
+            </p>
+          </div>
+          <figure class="media-frame">
+            <img
+              src="/src/assets/images/character-panel.webp"
+              alt="In-game WoW-style character sheet showing modular equipment slots, stats, action bars, and Ashford Plaza behind."
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>In-engine character panel displaying modular equipment slots, hero stats, and live preview.</figcaption>
+          </figure>
+        </div>
 
-          <article class="system-block">
-            <h3>Professions and Gathering</h3>
+        <div class="feature-split" data-reveal>
+          <div class="feature-text">
+            <h3>Gathering, Professions &amp; Wilderness Danger</h3>
             <p>
-              Choose two primary professions from dedicated Ashford town trainers across Blacksmithing, Mining, Herbalism, Alchemy, Skinning, Leatherworking, Tailoring, Enchanting, Cooking, First Aid, and Fishing. Craft from 112 recipes using materials gathered across 132 scattered wilderness nodes.
+              Roam outside town walls to mine ore veins, gather herbs along forest edges, and train crafting professions with dedicated Ashford townsfolk — earning gathering XP as the world comes alive.
             </p>
-          </article>
-
-          <article class="system-block">
-            <h3>Quests, Bags, and Keybinds</h3>
             <p>
-              Play through 46 quests with numbered objective areas and world map markers, manage a 16-slot backpack plus four equippable bag slots, track herbs, minerals, vendors, and quests on the minimap, and rebind every key in the options menu.
+              Zone creatures, elites, and rare spawns guard high-value ridges and roads with zero passive in-combat health regeneration, keeping every pull tactical.
             </p>
-          </article>
+          </div>
+          <figure class="media-frame">
+            <img
+              src="/src/assets/images/boss-matriarch.webp"
+              srcset="/src/assets/images/boss-matriarch-720.webp 720w, /src/assets/images/boss-matriarch.webp 1440w"
+              sizes="(max-width: 879px) 100vw, 52vw"
+              alt="Third-person combat against a giant spider matriarch overlooking twilight valleys in Ashford Vale."
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>Wilderness elite encounter on the twilight ridge overlooking Ashford Vale.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider-gem"></span>
+    </div>
+
+    <!-- Development Roadmap (no dates) -->
+    <section class="section section-veil" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container">
+        <div class="section-intro centered" data-reveal>
+          <h2 class="gold-heading" id="roadmap-title">Development Roadmap</h2>
+          <p>
+            An honest look at how Covenant of Ashes is being built step by step — matching our community roadmap on Discord, with no speculative release dates.
+          </p>
+        </div>
+
+        <ol class="roadmap-list" id="roadmap-list" data-reveal></ol>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider-gem"></span>
+    </div>
 
     <!-- Media Gallery -->
-    <section class="section section-media" id="media" aria-labelledby="media-title">
+    <section class="section" id="media" aria-labelledby="media-title">
       <div class="container">
-        <div class="section-intro">
-          <h2 id="media-title">In-Engine Screenshots</h2>
+        <div class="section-intro" data-reveal>
+          <h2 class="gold-heading" id="media-title">In-Engine Gallery</h2>
           <p>
-            Unretouched captures taken directly from Unreal Engine 5.8 development builds. Select any image to inspect it at full size.
+            Unretouched captures taken directly from Unreal Engine 5.8 development builds. Select any screenshot to inspect it full screen with keyboard navigation.
           </p>
         </div>
 
-        <div class="gallery-grid">
-          <figure class="gallery-item gallery-item-wide">
-            <button class="gallery-trigger" type="button" data-gallery-index="0" aria-label="Open full view: Ashford Dusk spell bloom with Necromancer and Ash-Fiend">
-              <img src="assets/images/necro-dusk-spell-bloom.webp" alt="Necromancer casting an orange spell ring in Ashford Plaza beside the glowing Ash-Fiend companion." width="1280" height="720" loading="lazy" decoding="async">
-            </button>
-            <figcaption>Ashford Dusk spell bloom with Necromancer and Ash-Fiend</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <button class="gallery-trigger" type="button" data-gallery-index="1" aria-label="Open full view: Citadel parapet overlooking the coast">
-              <img src="assets/images/hero-bastion-parapet.webp" alt="Armored warrior standing beside a glowing brazier on the citadel roof overlooking the harbor." width="1014" height="550" loading="lazy" decoding="async">
-            </button>
-            <figcaption>Citadel parapet overlooking the coast</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <button class="gallery-trigger" type="button" data-gallery-index="2" aria-label="Open full view: Highhold aerial harbor and hillside citadel">
-              <img src="assets/images/world-highhold-aerial.webp" alt="Aerial view of Highhold harbor, sea-gate towers, and lit cobblestone roads winding up to the citadel." width="1014" height="550" loading="lazy" decoding="async">
-            </button>
-            <figcaption>Highhold harbor and hillside citadel</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <button class="gallery-trigger" type="button" data-gallery-index="3" aria-label="Open full view: Stone citadel with rooftop pyres">
-              <img src="assets/images/world-bastion-pyres.webp" alt="Multi-tiered stone citadel with flaming rooftop pyres and glowing arched windows at twilight." width="1014" height="550" loading="lazy" decoding="async">
-            </button>
-            <figcaption>Stone citadel with rooftop pyres and gatehouse bridge</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <button class="gallery-trigger" type="button" data-gallery-index="4" aria-label="Open full view: Ashford Vale lantern-lit cobblestone street">
-              <img src="assets/images/world-ashford-streetlamps.webp" alt="Cobblestone street lined with a wrought-iron lantern and timber-framed houses with warm glowing windows." width="1014" height="550" loading="lazy" decoding="async">
-            </button>
-            <figcaption>Ashford Vale lantern-lit cobblestone street</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <button class="gallery-trigger" type="button" data-gallery-index="5" aria-label="Open full view: Sunken Crypt dungeon encounter">
-              <img src="assets/images/dungeon-sunken-crypt.webp" alt="Necromancer and companion entering the brazier-lit Sunken Crypt hall facing Drowned Chorister enemies." width="1280" height="744" loading="lazy" decoding="async">
-            </button>
-            <figcaption>Sunken Crypt dungeon encounter against Drowned Choristers</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <button class="gallery-trigger" type="button" data-gallery-index="6" aria-label="Open full view: Torchlit dungeon corridor in the Drowned Marches">
-              <img src="assets/images/dungeon-drowned-marches.webp" alt="Armored warrior inside a narrow stone dungeon corridor lit by flanking wall torches." width="1014" height="550" loading="lazy" decoding="async">
-            </button>
-            <figcaption>Torchlit dungeon corridor in the Drowned Marches</figcaption>
-          </figure>
-
-          <figure class="gallery-item gallery-item-wide">
-            <button class="gallery-trigger" type="button" data-gallery-index="7" aria-label="Open full view: Ashford Dusk village plaza wide overview">
-              <img src="assets/images/ashford-dusk-plaza.webp" alt="Wide dusk overview of Ashford Plaza showing glowing tavern windows, street lanterns, and town NPCs." width="1280" height="720" loading="lazy" decoding="async">
-            </button>
-            <figcaption>Ashford Plaza wide overview at dusk</figcaption>
-          </figure>
-        </div>
+        <div class="gallery-grid" id="gallery-grid" data-reveal></div>
       </div>
     </section>
 
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider-gem"></span>
+    </div>
+
     <!-- Dev Updates -->
-    <section class="section section-updates" id="updates" aria-labelledby="updates-title">
+    <section class="section section-alt" id="updates" aria-labelledby="updates-title">
       <div class="container">
-        <div class="section-intro">
-          <h2 id="updates-title">Development Milestones</h2>
+        <div class="section-intro" data-reveal>
+          <h2 class="gold-heading" id="updates-title">Development Log</h2>
           <p>
-            Recent progress verified directly in the Unreal Engine 5.8 build and automated test suite.
+            Recent milestones from the Unreal Engine 5.8 build.
           </p>
         </div>
 
-        <ol class="updates-list">
-          <li class="update-item">
-            <div class="update-meta">
-              <time datetime="2026-12-23">Dec 23, 2026</time>
-              <span>Milestone 30</span>
-            </div>
-            <div class="update-body">
-              <h3>Ashford Dusk lighting and stylized master shader</h3>
-              <p>
-                Implemented the runtime Ashford Dusk post-processing volume with manual exposure, filmic grading, controlled HDR bloom, and 58 managed amber practicals. Published the stylized master shader with paint-ramp shading, cool moonlight Fresnel rim, and boosted Soulfire orb emission.
-              </p>
-            </div>
-          </li>
-
-          <li class="update-item">
-            <div class="update-meta">
-              <time datetime="2026-12-23">Dec 23, 2026</time>
-              <span>Milestone 29</span>
-            </div>
-            <div class="update-body">
-              <h3>Necromancer vertical slice and towering Ash-Fiend</h3>
-              <p>
-                Re-rigged the 2K PBR hooded Necromancer hero and glowing bone staff across both Character Creation and live gameplay, paired with the towering magma-veined Ash-Fiend companion, grounded locomotion, and spell cast montages.
-              </p>
-            </div>
-          </li>
-
-          <li class="update-item">
-            <div class="update-meta">
-              <time datetime="2026-12-23">Dec 23, 2026</time>
-              <span>Milestones 27 to 28</span>
-            </div>
-            <div class="update-body">
-              <h3>Native human rigs, custom 2K PBR weapons, and sheathing</h3>
-              <p>
-                Built native-skeleton Human Male (178 cm) and Female (166 cm) base meshes with UE5 IK Retargeters, relaxed out-of-combat idles, Z-key back-sheathing, and four sculpted 2K PBR weapons: Longsword, Heater Shield, Runed Staff, and Dagger.
-              </p>
-            </div>
-          </li>
-
-          <li class="update-item">
-            <div class="update-meta">
-              <time datetime="2026-12-22">Dec 22, 2026</time>
-              <span>Milestones 14 to 15</span>
-            </div>
-            <div class="update-body">
-              <h3>Ashford Vale overhaul, pet bar, and dedicated trainers</h3>
-              <p>
-                Replaced 20,570 instanced trees across all biomes with custom models, eliminated untextured terrain tiles, established the 90-meter Ashford Plaza sanctuary, split profession trainers across individual townsfolk, and added the Pet Unit Frame and 7-button Pet Bar.
-              </p>
-            </div>
-          </li>
-
-          <li class="update-item">
-            <div class="update-meta">
-              <time datetime="2026-12-22">Dec 22, 2026</time>
-              <span>Milestones 12 to 13</span>
-            </div>
-            <div class="update-body">
-              <h3>Original spellbook, recorded multi-layer audio, and multiplayer loopback</h3>
-              <p>
-                Added 36 original Level 1 to 16 spells across all seven classes, replaced synth effects with 48 kHz multi-layer recorded CC0 audio, locked all 256 terrain tiles loaded, and verified a packaged Windows listen server with two connected clients.
-              </p>
-            </div>
-          </li>
-        </ol>
+        <ol class="updates-list" id="updates-list" data-reveal></ol>
       </div>
     </section>
 
     <!-- Community -->
-    <section class="section section-community" id="community" aria-labelledby="community-title">
-      <div class="container community-inner">
-        <h2 id="community-title">Follow the Journey into Vaelor</h2>
+    <section class="community-section" id="community" aria-labelledby="community-title">
+      <img
+        class="community-bg"
+        src="/src/assets/images/ashford-lake.webp"
+        alt=""
+        loading="lazy"
+        decoding="async"
+      >
+      <div class="community-scrim" aria-hidden="true"></div>
+
+      <div class="container community-inner" data-reveal>
+        <img
+          class="community-sigil"
+          src="/src/assets/images/crown-sigil.webp"
+          alt="Covenant of Ashes crown sigil"
+          width="96"
+          height="96"
+          loading="lazy"
+          decoding="async"
+        >
+        <h2 class="gold-heading" id="community-title">Join the Covenant</h2>
         <p>
-          Covenant of Ashes is actively in development on Unreal Engine 5.8. Join the Discord to follow milestone progress, see new art drops, and share feedback as Vaelor takes shape.
+          Follow development progress, see new art and undead creature drops as they land, and be first in line when Closed Playtest invites roll out to Playtesters on Discord.
         </p>
-        <a class="cta-primary cta-discord" href="https://discord.gg/kRW4ZWgRWd" target="_blank" rel="noopener noreferrer">
+        <a
+          class="cta-primary"
+          href="https://discord.gg/kRW4ZWgRWd"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/>
           </svg>
@@ -562,18 +552,38 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-name">Covenant of Ashes</span>
-        <p class="footer-note">Stylized dark-fantasy MMO in development on Unreal Engine 5.8. No tracking, cookies, or analytics.</p>
+      <div>
+        <div class="footer-brand-row">
+          <img
+            class="brand-sigil"
+            src="/src/assets/images/crown-sigil-256.webp"
+            alt=""
+            width="28"
+            height="28"
+            loading="lazy"
+          >
+          <span class="brand-name">Covenant of Ashes</span>
+        </div>
+        <p class="footer-note">
+          Stylized dark-fantasy MMORPG in development on Unreal Engine 5.8. No tracking, cookies, or analytics.
+        </p>
       </div>
+
       <nav class="footer-nav" aria-label="Footer navigation">
         <a href="#world">World</a>
         <a href="#necromancer">Necromancer</a>
         <a href="#classes">Classes</a>
-        <a href="#features">Features</a>
+        <a href="#features">Systems</a>
+        <a href="#roadmap">Roadmap</a>
         <a href="#media">Media</a>
-        <a href="#updates">Updates</a>
-        <a href="https://discord.gg/kRW4ZWgRWd" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="#updates">Dev Log</a>
+        <a
+          href="https://discord.gg/kRW4ZWgRWd"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Discord
+        </a>
       </nav>
     </div>
   </footer>
@@ -584,17 +594,17 @@
     <div class="lightbox-panel">
       <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close screenshot viewer">&times;</button>
       <figure class="lightbox-figure">
-        <img id="lightbox-img" src="" alt="">
+        <img id="lightbox-img" alt="">
         <figcaption id="lightbox-caption"></figcaption>
       </figure>
       <div class="lightbox-controls">
         <button class="lightbox-nav" type="button" id="lightbox-prev" aria-label="Previous screenshot">Previous</button>
-        <span class="lightbox-count" id="lightbox-count">1 / 8</span>
+        <span class="lightbox-count" id="lightbox-count">1 / 12</span>
         <button class="lightbox-nav" type="button" id="lightbox-next" aria-label="Next screenshot">Next</button>
       </div>
     </div>
   </div>
 
-  <script src="app.js" defer></script>
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>

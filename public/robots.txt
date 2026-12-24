@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://covenant-of-ashes.pages.dev/sitemap.xml
