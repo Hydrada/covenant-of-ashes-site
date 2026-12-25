@@ -119,12 +119,12 @@ export const ZONES = [
 
 export const NECRO_VIEWS = [
   {
-    id: 'ash-fiend',
-    label: 'Ash-Fiend',
+    id: 'bonewarden',
+    label: 'Bonewarden',
     src: ashFiend,
-    alt: 'Front and rear studio view of the undead Ash-Fiend construct: weathered bone, sinew, and grave ash glowing with teal soulfire inside its ribcage.',
+    alt: 'Front and rear studio view of the undead Bonewarden construct: weathered bone, sinew, and grave ash glowing with teal soulfire inside its ribcage.',
     caption:
-      'The undead Ash-Fiend — a risen construct of bone, sinew, and grave ash bound by teal soulfire. Not a demon.'
+      'The undead Bonewarden — a risen construct of bone, sinew, and grave ash bound by teal soulfire. Not a demon.'
   },
   {
     id: 'boneguard',
@@ -159,9 +159,9 @@ export const CLASSES = [
     status: 'First Class · Vertical Slice',
     meta: 'Cloth armor · Will & Soul Shards · Spellcrafter of the dead',
     summary:
-      'A spellcrafter of the dead, not demons. Fights beside a permanent undead Ash-Fiend companion controlled via the 7-button Pet Bar and calls forth the Boneguard summon for decisive bursts.',
+      'A spellcrafter of the dead, not demons. Fights beside a permanent undead Bonewarden companion controlled via the 7-button Pet Bar and calls forth the Boneguard summon for decisive bursts.',
     identity: 'Cloth robes and bone staff with necrotic soulfire casting, curses, and disciplined undead pet control.',
-    companion: 'Permanent undead Ash-Fiend construct plus timed Summon Boneguard sentinel.',
+    companion: 'Permanent undead Bonewarden construct plus timed Summon Boneguard sentinel.',
     spells: 'Blight (Lv 22), Soul Siphon (Lv 26), Grim Harvest (Lv 30), Crimson Cataclysm (Lv 35), Abyssal Reckoning (Lv 40 capstone).'
   },
   {
@@ -241,7 +241,7 @@ export const ROADMAP = [
     items: [
       'A 4 km open world with seven zones for levels 1–40, from Ashford Vale to the Pale Citadel',
       'Base characters for Human and Elf, male and female, with hair, face and skin customization',
-      'The Necromancer, our first class: a full spell kit, an undead Ash-Fiend pet and a summoned Boneguard',
+      'The Necromancer, our first class: a full spell kit, an undead Bonewarden pet and a summoned Boneguard',
       'WoW-style tab-target combat, UI, quests, NPCs and village life in Ashford'
     ]
   },
@@ -403,8 +403,8 @@ export const GALLERY = [
 export const DEV_UPDATES = [
   {
     label: 'Recent Pass',
-    title: 'Undead Ash-Fiend rebuild & Ashford Vale dusk lighting',
-    body: 'Replaced the old pet model with the newly sculpted bone-and-ash Ash-Fiend lit by teal soulfire, refreshed the hooded Boneguard silhouette, and rolled out twilight practical lighting across Ashford Gatehouse, Ashwater Bridge, and the surrounding valley.'
+    title: 'Undead Bonewarden rebuild & Ashford Vale dusk lighting',
+    body: 'Replaced the old pet model with the newly sculpted bone-and-ash Bonewarden lit by teal soulfire, refreshed the hooded Boneguard silhouette, and rolled out twilight practical lighting across Ashford Gatehouse, Ashwater Bridge, and the surrounding valley.'
   },
   {
     label: 'World Build',

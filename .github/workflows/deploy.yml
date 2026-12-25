@@ -1,4 +1,4 @@
-name: Deploy Covenant of Ashes site to GitHub Pages
+name: Redirect GitHub Pages to Cloudflare Pages
 
 on:
   push:
@@ -21,14 +21,50 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Build redirect page
+        run: |
+          mkdir -p _gh_redirect
+          cat <<'EOF' > _gh_redirect/index.html
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Covenant of Ashes — Moved</title>
+            <meta http-equiv="refresh" content="0; url=https://covenant-of-ashes.pages.dev/">
+            <link rel="canonical" href="https://covenant-of-ashes.pages.dev/">
+            <script>window.location.replace("https://covenant-of-ashes.pages.dev/");</script>
+            <style>
+              body {
+                margin: 0;
+                min-height: 100vh;
+                display: grid;
+                place-items: center;
+                background: #060508;
+                color: #f0e9dc;
+                font-family: system-ui, -apple-system, sans-serif;
+                text-align: center;
+                padding: 1.5rem;
+              }
+              a { color: #f4dca0; }
+            </style>
+          </head>
+          <body>
+            <main>
+              <h1>Covenant of Ashes has moved</h1>
+              <p>Redirecting to <a href="https://covenant-of-ashes.pages.dev/">https://covenant-of-ashes.pages.dev/</a>…</p>
+            </main>
+          </body>
+          </html>
+          EOF
+          cp _gh_redirect/index.html _gh_redirect/404.html
+          touch _gh_redirect/.nojekyll
       - name: Setup Pages
         uses: actions/configure-pages@v5
-      - name: Upload artifact
+      - name: Upload redirect artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "_gh_redirect"
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
