@@ -862,35 +862,359 @@ button {
   color: var(--text-muted);
 }
 
-/* Races strip */
-.races-band {
-  margin-top: clamp(2.8rem, 5vw, 4rem);
-  padding: 1.5rem 1.8rem;
-  border-top: 1px solid var(--gold-line);
-  border-bottom: 1px solid var(--gold-line);
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.25rem;
-  align-items: center;
+/* ==========================================================================
+   Canon Factions: The Order vs The Hollow (Pure CSS Heraldry)
+   ========================================================================== */
+.section-factions {
+  padding-block: clamp(3.6rem, 5.6vw, 4.9rem);
+  background:
+    radial-gradient(ellipse 55% 65% at 15% 45%, rgba(28, 56, 110, 0.22), transparent 68%),
+    radial-gradient(ellipse 55% 65% at 85% 45%, rgba(145, 92, 198, 0.14), transparent 68%),
+    radial-gradient(ellipse 40% 50% at 80% 75%, rgba(227, 106, 39, 0.1), transparent 65%),
+    #0b0a0f;
 }
 
-@media (min-width: 780px) {
-  .races-band {
-    grid-template-columns: 260px 1fr;
-    gap: 2.5rem;
+.section-factions .section-intro {
+  max-width: 1140px;
+  margin-bottom: clamp(1.65rem, 2.6vw, 2.15rem);
+}
+
+.faction-clash {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+@media (min-width: 860px) {
+  .faction-clash {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 1.75rem;
+    align-items: stretch;
   }
 }
 
-.races-band h3 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: var(--text-h3);
-  color: var(--gold-bright);
+.banner-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.56);
+  transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
 }
 
-.races-band p {
+.banner-panel:hover {
+  transform: translateY(-3px);
+}
+
+/* Top heraldic pennant strip */
+.banner-ribbon {
+  height: 10px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.banner-ribbon-order {
+  background: linear-gradient(
+    90deg,
+    #112447 0%,
+    #1d3a70 28%,
+    #b62b3b 50%,
+    #1d3a70 72%,
+    #112447 100%
+  );
+  border-bottom: 1px solid rgba(244, 216, 140, 0.55);
+}
+
+.banner-ribbon-hollow {
+  background: linear-gradient(
+    90deg,
+    #25232b 0%,
+    #9f7bc9 30%,
+    #e36a27 52%,
+    #8d69b8 74%,
+    #25232b 100%
+  );
+  border-bottom: 1px solid rgba(226, 218, 200, 0.34);
+}
+
+/* THE ORDER — Steel, Gold, Deep Navy & Crimson */
+.banner-order {
+  border: 1px solid rgba(212, 166, 82, 0.45);
+  background:
+    linear-gradient(135deg, rgba(192, 208, 230, 0.08) 0%, transparent 40%),
+    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(182, 43, 59, 0.24), transparent 65%),
+    linear-gradient(180deg, #101f3d 0%, #0b1529 58%, #080f1d 100%);
+}
+
+.banner-order::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(200, 214, 232, 0.025) 0 2px,
+      transparent 2px 18px
+    );
+}
+
+.banner-order:hover {
+  box-shadow: 0 32px 76px rgba(0, 0, 0, 0.65), 0 0 36px rgba(212, 166, 82, 0.16);
+}
+
+/* THE HOLLOW — Ash-Grey, Bone, Ember-Orange & Pale Violet */
+.banner-hollow {
+  border: 1px solid rgba(169, 132, 214, 0.38);
+  background:
+    radial-gradient(ellipse 75% 50% at 20% 0%, rgba(169, 132, 214, 0.18), transparent 64%),
+    radial-gradient(ellipse 75% 55% at 82% 100%, rgba(227, 106, 39, 0.18), transparent 65%),
+    linear-gradient(180deg, #211f26 0%, #17151b 55%, #111014 100%);
+}
+
+.banner-hollow::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(
+      125deg,
+      rgba(226, 218, 200, 0.024) 0 1px,
+      transparent 1px 16px
+    );
+}
+
+.banner-hollow:hover {
+  box-shadow: 0 32px 76px rgba(0, 0, 0, 0.65), 0 0 36px rgba(227, 106, 39, 0.16);
+}
+
+.banner-inner {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.55rem, 2.6vw, 2.1rem);
+  text-align: center;
+}
+
+/* Pure CSS geometric heraldic crests */
+.banner-crest {
+  width: 52px;
+  height: 58px;
+  margin: 0 auto 0.95rem;
+  position: relative;
+}
+
+.banner-crest-order {
+  background: linear-gradient(180deg, #f0d28b 0%, #b88735 55%, #7c5620 100%);
+  clip-path: polygon(50% 0%, 100% 18%, 90% 72%, 50% 100%, 10% 72%, 0% 18%);
+  box-shadow: 0 0 24px rgba(182, 43, 59, 0.42);
+}
+
+.banner-crest-order::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  background: linear-gradient(180deg, #9d2433 0%, #152b54 68%, #0c1a36 100%);
+  clip-path: polygon(50% 0%, 100% 18%, 90% 72%, 50% 100%, 10% 72%, 0% 18%);
+}
+
+.banner-crest-order::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 15%;
+  bottom: 18%;
+  width: 4px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, #f8e5b2, #cfd8e4);
+  box-shadow: 0 -2px 0 0 transparent;
+  clip-path: polygon(50% 0%, 100% 18%, 72% 18%, 72% 100%, 28% 100%, 28% 18%, 0% 18%);
+}
+
+.banner-crest-hollow {
+  background: linear-gradient(180deg, #e2dac8 0%, #9f7bc9 52%, #e36a27 100%);
+  clip-path: polygon(50% 0%, 96% 36%, 82% 84%, 50% 100%, 18% 84%, 4% 36%);
+  box-shadow: 0 0 24px rgba(159, 123, 201, 0.35);
+}
+
+.banner-crest-hollow::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  background: linear-gradient(180deg, #27242e 0%, #151419 100%);
+  clip-path: polygon(50% 0%, 96% 36%, 82% 84%, 50% 100%, 18% 84%, 4% 36%);
+}
+
+.banner-crest-hollow::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 24%;
+  width: 16px;
+  height: 24px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, #f1e9d8 0%, #ff9447 100%);
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.banner-kicker {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.banner-kicker-order {
+  color: #c5d1e3;
+}
+
+.banner-kicker-hollow {
+  color: #c6b5dc;
+}
+
+.banner-inner h3 {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-ornate);
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
+.banner-order h3 {
+  color: #f4d88c;
+  background: linear-gradient(180deg, #fff1c6 0%, #e0b254 55%, #b5842e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.banner-hollow h3 {
+  color: #e4dccb;
+  background: linear-gradient(180deg, #f2ecdf 0%, #c9bfae 54%, #9c8e83 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.banner-desc {
+  margin: 0 auto 1.2rem;
+  max-width: 44ch;
+  color: var(--text-primary);
+}
+
+.banner-meta {
+  margin: 0 0 1.35rem;
+  padding-top: 1.05rem;
+  text-align: left;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.banner-order .banner-meta {
+  border-top: 1px solid rgba(212, 166, 82, 0.28);
+}
+
+.banner-hollow .banner-meta {
+  border-top: 1px solid rgba(226, 218, 200, 0.2);
+}
+
+.banner-meta dt {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.2rem;
+}
+
+.banner-order .banner-meta dt {
+  color: #e7c06c;
+}
+
+.banner-hollow .banner-meta dt {
+  color: #ff9c57;
+}
+
+.banner-meta dd {
   margin: 0;
+  font-size: 0.95rem;
   color: var(--text-body);
+}
+
+/* Battle cry callout anchored evenly along panel bottom */
+.battle-cry {
+  margin: auto 0 0;
+  padding: 1rem 1.25rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.18rem, 1.9vw, 1.48rem);
+  letter-spacing: 0.05em;
+  border-radius: var(--radius-sm);
+}
+
+.battle-cry-order {
+  color: #fff2cc;
+  background: linear-gradient(90deg, rgba(158, 35, 48, 0.34), rgba(21, 43, 84, 0.56), rgba(158, 35, 48, 0.34));
+  border: 1px solid rgba(244, 216, 140, 0.42);
+  text-shadow: 0 2px 16px rgba(182, 43, 59, 0.45);
+}
+
+.battle-cry-hollow {
+  color: #f4ece0;
+  background: linear-gradient(90deg, rgba(159, 123, 201, 0.24), rgba(33, 30, 38, 0.72), rgba(227, 106, 39, 0.28));
+  border: 1px solid rgba(227, 106, 39, 0.42);
+  text-shadow: 0 2px 16px rgba(227, 106, 39, 0.35);
+}
+
+/* Centered VS diamond (diamond rotated, text upright) */
+.clash-emblem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin: 0.15rem auto;
+}
+
+.clash-emblem::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  background: #0c0b11;
+  border: 1px solid var(--gold-line-strong);
+  transform: rotate(45deg);
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.65), 0 0 18px rgba(212, 166, 82, 0.18);
+}
+
+.clash-emblem span {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  color: var(--gold-bright);
+  line-height: 1;
+}
+
+@media (min-width: 860px) {
+  .clash-emblem {
+    align-self: center;
+    margin: 0;
+  }
+}
+
+.factions-footnote {
+  margin: 2rem auto 0;
+  max-width: 62ch;
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
 }
 
 /* ==========================================================================
